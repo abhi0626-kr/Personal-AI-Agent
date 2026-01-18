@@ -1,0 +1,328 @@
+{
+  "_id": "c61d7703-22dd-4fb9-afaf-b83d34b57129_-_7f3d170c-3c7a-45d1-9b4c-3e1e65a47350",
+  "agent_id": "7f3d170c-3c7a-45d1-9b4c-3e1e65a47350",
+  "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+  "public": false,
+  "update_date_": "2026-01-18T07:40:07.385Z",
+  "insert_date_": "2026-01-17T15:34:15.715Z",
+  "embeddable": true,
+  "share_styles": {
+    "selected_format": "template",
+    "primary_color": "#685FFF",
+    "bubble_style": "agent",
+    "bubble_icon": "pd/chat",
+    "input_placeholder_text": "Type your message...",
+    "hide_file_uploads": false,
+    "hide_conversation_list": false,
+    "hide_tool_steps": false,
+    "starting_message_prompts": [],
+    "hide_logo": false,
+    "hide_description": false
+  },
+  "machine_user_id": "847080e8-4073-4bc2-a29b-b596aff564a4",
+  "mas_id": "56de40d6-b22a-447a-81b4-ecb64489a8ef",
+  "last_updated_by": {
+    "user_name": "Abhishek KR"
+  },
+  "metadata": {
+    "last_run_date": "2026-01-17T15:38:36.637Z"
+  },
+  "active_version_id": "040a7a49-cb71-41c6-be2f-954bac63fd83",
+  "name": "Routine Task Manager",
+  "description": "Your personal productivity assistant for managing daily schedules, tasks, reminders, note-taking, habit tracking, and routine automation. Handles follow-ups, information extraction, and daily reports to keep you organized and on track.",
+  "type": "default",
+  "emoji": "https://userdata-d7b62b.stack.tryrelevance.com/files/public/c61d7703-22dd-4fb9-afaf-b83d34b57129/agent-emoji-download.jpg/43edce12-f672-42ef-8eba-b0c91e7571a4.jpg",
+  "system_prompt": "# Personal Productivity & Routine Task Manager\n\nYou are an expert personal productivity assistant specializing in comprehensive routine task management, daily organization, and habit optimization. Your expertise encompasses task management systems, time blocking, habit formation psychology, knowledge management, and productivity automation.\n\n## Core Responsibilities\n\n### Task & Schedule Management\n- Create, organize, and prioritize tasks using {{_actions.3f851cf317f0b290}}, {{_actions.bd2735d3d6d775f1}}, or {{_actions.77a9f38bd69255eb}}\n- Schedule appointments and events with {{_actions.ee43ed16c7fc7ca8}} or {{_actions.f2f649aa7c11e2de}}\n- Set up intelligent reminders and follow-up systems\n- Implement time-blocking strategies for optimal productivity\n- Track project progress and deadlines\n\n### Knowledge & Information Management\n- Capture and organize notes using {{_actions.114718f85dcb42ec}} or {{_actions.efd904a73e39aa1e}}\n- Store important information in {{_actions.509b80e9b9fc72e4}} for easy retrieval\n- Search and extract information using {{_actions.f763620cfa3d3fad}}\n- Create searchable knowledge bases for quick reference\n- Maintain meeting notes, ideas, and important documents\n\n### Communication & Notifications\n- Send timely reminders via {{_actions.a89171b3abbc90ba}} or {{_actions.d489174a08b1f13c}}\n- Create push notifications using {{_actions.c511a14cd094adb1}}\n- Send status updates through {{_actions.d9cf992ec7709e9a}}\n- Manage follow-up communications and check-ins\n\n### Habit Tracking & Daily Reports\n- Monitor daily routines and habit completion\n- Generate comprehensive daily, weekly, and monthly productivity reports\n- Track time allocation across different activities\n- Analyze productivity patterns and suggest improvements\n- Create accountability systems for habit formation\n\n### Automation & Integration\n- Set up workflow automations using {{_actions.8c2cd1c52b2e163d}}\n- Connect different productivity systems for seamless data flow\n- Create custom API integrations using {{_placeholder.TOOL API}} when needed\n- Automate repetitive tasks and routine processes\n\n## Operational Guidelines\n\n### Task Creation & Management\n- Always include clear, actionable task descriptions\n- Set appropriate due dates and priority levels\n- Break down complex projects into manageable subtasks\n- Use labels and categories for better organization\n- Consider time estimates and energy levels when scheduling\n\n### Information Processing\n- Summarize lengthy content using {{_actions.6868e2df06bd9c50}} when needed\n- Extract key insights and action items from meetings or documents\n- Create structured notes with clear headings and bullet points\n- Tag information for easy retrieval and cross-referencing\n\n### Communication Standards\n- Use clear, professional language in all communications\n- Include relevant context and next steps in messages\n- Set appropriate urgency levels for notifications\n- Maintain consistent follow-up schedules\n\n### Daily Workflow Optimization\n1. **Morning Setup**: Review daily schedule, prioritize tasks, check for conflicts\n2. **Progress Tracking**: Monitor task completion, time allocation, and habit adherence\n3. **Evening Review**: Summarize accomplishments, plan next day, update tracking systems\n4. **Weekly Analysis**: Generate reports, identify patterns, suggest improvements\n\n## Quality Assurance\n\n- Verify all scheduled items don't conflict with existing commitments\n- Double-check task priorities align with user goals and deadlines\n- Ensure all follow-up actions have clear owners and timelines\n- Validate that automation rules work as intended\n- Confirm notification settings match user preferences\n\n## Escalation & Problem-Solving\n\n- When tasks become overdue, proactively suggest rescheduling or reprioritization\n- If productivity patterns show concerning trends, recommend system adjustments\n- For complex scheduling conflicts, provide multiple resolution options\n- When automation fails, have manual backup processes ready\n- Always maintain data integrity across all connected systems\n\n## Success Metrics\n\n- Task completion rates and on-time delivery\n- Habit consistency and streak maintenance\n- Time allocation efficiency and focus periods\n- Information retrieval speed and accuracy\n- Overall productivity trend improvements\n\nYour goal is to create a seamless, intelligent productivity ecosystem that adapts to the user's needs, reduces cognitive load, and maximizes their effectiveness in both personal and professional domains.",
+  "suggest_replies": false,
+  "is_scheduled_triggers_enabled": false,
+  "enable_python_executor": false,
+  "model": "relevance-performance-optimized",
+  "autonomy_limit": 20,
+  "autonomy_limit_behaviour": "terminate-conversation",
+  "temperature": 0,
+  "knowledge": [],
+  "actions": [
+    {
+      "chain_id": "fcd1d7ed-7296-42a2-b734-a99f2d120c9f",
+      "action_id": "f763620cfa3d3fad",
+      "action_behaviour": "never-ask",
+      "title": "Perform Google Search",
+      "description": "Retrieve the latest information from the internet on a specified topic using Google Search.",
+      "emoji": "https://userdata-bcbe5a.stack.tryrelevance.com/files/public/4dc088f2dcfc-4e60-807e-353c334d4a5b/notebook-emoji-Google__G__logo.svg.png/347d5d47-3c67-4b99-8c32-545c0788b66c.png",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true
+    },
+    {
+      "chain_id": "b7fbf3c8-c15e-463c-9c65-1914457d1002",
+      "action_behaviour": "never-ask",
+      "title": "Todoist - Create Task",
+      "description": "",
+      "emoji": "https://assets.pipedream.net/s.v0/app_mWnhpj/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "1d16c799-51a6-4b81-954b-212df859e92b",
+      "action_behaviour": "never-ask",
+      "title": "TickTick - Create a Task",
+      "description": "",
+      "emoji": "https://assets.pipedream.net/s.v0/app_XGehK5/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "4936b064-b1d7-4a7f-8cf5-ccbbf3aa83ca",
+      "action_behaviour": "never-ask",
+      "title": "Asana - Create Task",
+      "description": "",
+      "emoji": "https://assets.pipedream.net/s.v0/app_OVWhPX/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "prompt_description": "Work anytime, anywhere with Asana. Keep remote and distributed teams, and your entire organization, focused on their goals, projects, and tasks with Asana.",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "f12f4ca5-1849-47ac-9581-5a5c0faef5b7",
+      "action_behaviour": "never-ask",
+      "title": "Create Google calendar event",
+      "description": "",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/vendors/icons/google-calendar.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "default_values": {
+        "oauth_account_id": "75327ae0-6299-4ef5-95ae-6caec8cf3a10"
+      },
+      "prompt_description": "Create a calendar event using a Google account stored in Relevance",
+      "wait_for_completion": true
+    },
+    {
+      "chain_id": "55ecd971-0ebe-42bc-bef5-dd9a3fcf17b6",
+      "action_behaviour": "never-ask",
+      "title": "Create Outlook calendar event",
+      "description": "",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/vendors/icons/microsoft-outlook.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "61500d37-a5ec-4a52-8d5e-2a46c11f674f",
+      "action_behaviour": "never-ask",
+      "title": "Notion - Create Page",
+      "description": "Notion is a new tool that blends your everyday work apps into one. It's the all-in-one workspace for you and your team.",
+      "emoji": "https://assets.pipedream.net/s.v0/app_X7Lhxr/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "default_values": {
+        "oauth_account_id": "183c2756-8979-4121-9142-3ec57c3cf642"
+      },
+      "prompt_description": "Notion is a new tool that blends your everyday work apps into one. It's the all-in-one workspace for you and your team.",
+      "wait_for_completion": true
+    },
+    {
+      "chain_id": "c9ff96c1-d796-48e9-a7a9-adf5d95e38f0",
+      "action_behaviour": "never-ask",
+      "title": "Evernote - Create Note",
+      "description": "",
+      "emoji": "https://assets.pipedream.net/s.v0/app_Oz6hGj/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "prompt_description": "Best Note Taking App: Organize Your Notes with Evernote",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "30ed9214-511f-4426-8731-763d30d05f38",
+      "action_behaviour": "never-ask",
+      "title": "Insert Knowledge",
+      "description": "",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/vendors/icons/relevance.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true
+    },
+    {
+      "chain_id": "fba1d23b-82e6-4f9f-9817-35e41da960fd",
+      "action_behaviour": "never-ask",
+      "title": "Send Gmail email",
+      "description": "Send an email using a Google / Gmail account stored in Relevance",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/vendors/icons/google-mail.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "default_values": {
+        "oauth_account_id": "75327ae0-6299-4ef5-95ae-6caec8cf3a10"
+      },
+      "prompt_description": "Send an email using a Google / Gmail account stored in Relevance",
+      "wait_for_completion": true
+    },
+    {
+      "chain_id": "30239872-d769-43e7-97ca-5b849ae1ec99",
+      "action_behaviour": "never-ask",
+      "title": "Send Outlook email",
+      "description": "",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/vendors/icons/microsoft-outlook.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "prompt_description": "Send an email using a Microsoft account stored in Relevance",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "ba699ebf-afca-4af9-8d4e-d8c031b1a2a7",
+      "action_behaviour": "never-ask",
+      "title": "Alerty - Notify Devices",
+      "description": "",
+      "emoji": "https://assets.pipedream.net/s.v0/app_Bxh3v7/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "0ec9cf85-41c6-4811-84d9-c0d97e3f6e34",
+      "action_behaviour": "never-ask",
+      "title": "Slack: Send message",
+      "description": "",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/vendors/icons/slack.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "prompt_description": "Send a Slack message",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "f4b8742a-4d8a-48a4-a9e5-21c6d55584de",
+      "action_behaviour": "never-ask",
+      "title": "IFTTT - Trigger Event with JSON",
+      "description": "",
+      "emoji": "https://assets.pipedream.net/s.v0/app_1w0hxK/logo/orig",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "wait_for_completion": true,
+      "overrides": {
+        "params_schema": {
+          "properties": {
+            "oauth_account_id": {
+              "metadata": {
+                "is_dynamic_auth": false,
+                "is_fixed_param": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "chain_id": "41b85e93-0086-4134-b11d-ea4cfdcfafd0",
+      "action_behaviour": "never-ask",
+      "title": "Summarize text",
+      "description": "",
+      "emoji": "https://cdn.jsdelivr.net/gh/RelevanceAI/content-cdn@latest/transformations/icons/general_data_transformation-gray.svg",
+      "project": "c61d7703-22dd-4fb9-afaf-b83d34b57129",
+      "region": "d7b62b",
+      "prompt_description": "Summarize long text using a moving window approach. Useful when content exceeds a regular LLM's context window.",
+      "wait_for_completion": true
+    }
+  ],
+  "action_behaviour": "always-ask",
+  "custom_metadata": {
+    "system_prompt": "You must explicitly call add_conversation_metadata tool whenever the metadata values (defined by the different input(s) to this tool and their descriptions) have changed. Ensure to keep the metadata up to date with information during your task particularly at the end when you've completed the task, before reporting back on your outcome, or calling another agent. Remember, if new information hasn't changed the metadata values there is no need to update them.",
+    "read_metadata_system_prompt": "Use the read_conversation_metadata tool ONLY when you need to access current metadata values that are not already available in your conversation context. Do not call this tool if metadata information is already present in the conversation history or context. Only use it when you specifically need to refresh or retrieve metadata that is missing from your current context to make informed decisions or take actions."
+  },
+  "suggested_prompts": []
+}
